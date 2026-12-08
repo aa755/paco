@@ -1,0 +1,6 @@
+(rocq.theory
+ (name Paco)
+ (package coq-paco)
+ (modules :standard \ example_upto examples tutorial)
+ (flags :standard -w -deprecated -w -notation-overridden -w -notation-for-abbreviation -w -rewrite-rw)
+ (theories Stdlib))
